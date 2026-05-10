@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+
+# Root-level CSV (app uses data/ copy)
+/Cancer_Data.csv
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Old saved models (backup from notebook)
+saved_models/
+
+# Large files from notebook
+*.pdf
+01_*.png
+02_*.png
+03_*.png
+04_*.png
+05_*.png
+06_*.png
+07_*.png
+08_*.png
+09_*.png
+10_*.png
+11_*.png
+12_*.png
+13_*.png
+14_*.png
+15_*.png
+16_*.png
+18_*.png
+19_*.png
+20_*.png
+final_model_comparison_dashboard.png
+predictions_confidence.png
+predictions_heatmap.png
+Cancer_Classification_ML_with_FE.ipynb
+Cancer_Classification_Predictions.ipynb
+*.pdf
+last part.pdf
